@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+   <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <title>Gestor de tareas</title>
+    <header>
+        <section>
+            <h1>Gestor de tareas</h1>
+            <p>Organiza tus tareas en esta pagina con diferentes opciones para hacerlo mas comodo y organizado</p>
+<nav>
+    <a href="index.html">inicio</a>
+    <a href="crear.html">Crear</a>
+    <a href="tareas.html">Tareas</a>
+    <a href="pendientes.html">Tareas pendientes</a>
+    <a href="completas.html">Tareas completas</a>
+</nav>
+        </section>
+    </header>
+    
+    <body>
+        <section id="crear">
+            <h2>Crear o anotar tus tareas</h2>
+            <form onsubmit="enviartarea(event)">
+                <label for="name">Tarea</label>
+                <input id="name" type="text" placeholder="Escribe el titulo/nombre de tu tarea">
+                <label for="desc">Descripcion</label>
+                <textarea id="desc" placeholder="Escribe una descripcion de que es lo que tienes que hacer (opcional)"></textarea>
+                <label for="categoria">Categoria:</label>
+                <select id="categoria">
+                    <option>Importante</option>
+                    <option>opcional</option>
+                    <option>otro</option>
+                </select>
+                <button type="submit">Guardar tarea</button>
+                <p id="resultado"></p>
+            </form>
+        </section>
+        <script src="script.js"></script>
+    </body>
+</html>

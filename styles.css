@@ -1,0 +1,86 @@
+header {
+    background-color: #780000;
+color:#ffffff;
+padding:30px; 
+margin-top:-10px;
+   margin-left:-10px;
+    margin-right:-20px;
+    background: no-repeat;
+    background-size: cover;
+  background-image: url(fondo\ azul.jpg);
+} 
+
+a {
+   padding:10px;
+    color: #ffffff;
+}
+
+#crear {
+   padding:20px;
+   padding-bottom:30px;
+   background-color: #003049;
+  color:white;
+   margin-left:-10px;
+    margin-right:-20px;
+}
+form {
+  
+    display:flex;
+    flex-direction: column;
+    margin:10px;
+    gap:20px;
+    
+}
+div {
+   
+    display:flex;
+    gap:10px;
+
+    
+
+}
+article {
+    position: relative;
+     background-color:#eafcff;
+  border-style: double;
+    border-width: 10px;
+    border-color:black;
+    padding:0px;
+
+
+} 
+article h3 {
+    margin-right: 15px;
+}
+article button {
+background-color: #ffffff;
+    position: absolute;
+    top: 10px;
+    right: 5px;
+
+    width: 30px;
+    height: 30px;
+
+    padding: 0;
+}
+
+
+
+body {
+   
+    background:no-repeat;
+    background-size: cover;
+       background-image: url(minimalist\ waves.jpg);
+       
+       background-color: #003049;
+} 
+#tareaslist {
+    display:flex;
+     flex-wrap: wrap;
+
+}
+
+
+button:hover {
+    background-color: rgb(162, 212, 245);
+}
